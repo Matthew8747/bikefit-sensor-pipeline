@@ -1,0 +1,70 @@
+# Rule: code, docs and group-level charts only. Participant data never goes in git.
+# Git can't ignore outputs saved INSIDE a notebook: tools/check_public.py catches those.
+
+# ---- Raw data and generated folders ----
+/demo/
+/borg/
+/cosmed/
+/mo-cap*/
+/site-data/
+/processed*/
+/results/
+/demo_run/
+/notebooks_rerun/
+
+# ---- Data file types, anywhere ----
+*.xlsx
+*.xls
+*.csv
+*.tsv
+*.json
+*.json.gz
+*.xml
+*.bson
+*.qtm
+*.c3d
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.zip
+*.pdf
+*.html
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.log
+
+# ---- The only exceptions: made-up data and group-level charts ----
+!/fake_data/demo/session-1-form.xlsx
+!/fake_data/borg/borg.xlsx
+!/fake_data/cosmed/participant-9??-session-?.xlsx
+!/docs/figures/*.png
+
+# ---- Notebook backups ----
+*.bak
+.ipynb_checkpoints/
+
+# ---- Secrets and private settings ----
+.env
+.env.*
+*.pem
+*.key
+*token*
+*secret*
+*credentials*
+private_settings.yaml
+
+# ---- Python, environments, editors, OS ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
