@@ -2,9 +2,9 @@
 
 **Does a professional bike fit measurably change how a rider's body works, and does it differ between men and women?**
 
-My University of Bath dissertation (82%). I built the pipeline that turns six kinds of raw sensor data from a lab study of 51 cyclists into statistics, machine learning and a report.
+My University of Bath [dissertation](Matthew_Pearson_Dissertation.pdf) (82%). I built the pipeline that turns six kinds of raw sensor data from a lab study of 51 cyclists into statistics, machine learning and a report.
 
-> **No participant data is in this repository.** The demo uses made-up riders.
+> **No participant data files are in this repository.** The demo uses made-up riders.
 
 ## The problem
 
@@ -68,12 +68,13 @@ Results appear in `demo_run/processed/`. The 12 demo riders are random numbers w
 
 ## Why the real data isn't here
 
-The recordings include body measurements, health answers and physical performance. Participants were promised confidentiality, and even coded data could identify someone in a small group. Only group-level results are shown.
+The recordings include body measurements, health answers and physical performance. Participants were promised confidentiality, and even coded data could identify someone in a small group. This README shows group-level results only. The dissertation also includes a photo and some single-rider charts, shared with consent.
 
 ## Find your way around
 
 | Path | What's in it |
 |---|---|
+| [`Matthew_Pearson_Dissertation.pdf`](Matthew_Pearson_Dissertation.pdf) | The full dissertation |
 | [`notebooks/`](notebooks) | The pipeline, in order from 01 to 08 |
 | [`pipeline_v2/`](pipeline_v2) | Tools written after the dissertation |
 | [`PIPELINE.md`](PIPELINE.md) | Method details for each step |

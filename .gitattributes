@@ -3,3 +3,4 @@
 .githooks/* text eol=lf
 *.xlsx binary
 *.png binary
+*.pdf binary

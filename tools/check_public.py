@@ -17,7 +17,7 @@ SKIP = {'.git', '.venv', 'venv', 'demo_run', '__pycache__', '.ipynb_checkpoints'
 DATA = {'.xlsx', '.xls', '.csv', '.tsv', '.json', '.gz', '.xml', '.bson', '.qtm', '.c3d', '.npy', '.npz',
         '.parquet', '.pkl', '.zip', '.pdf', '.html', '.jpg', '.jpeg', '.mp4', '.png'}
 OK = re.compile(r'^(fake_data/(demo/session-1-form|borg/borg|cosmed/participant-9(0[1-9]|1[0-2])-session-[23])\.xlsx'
-                r'|docs/figures/[a-z_]+\.png)$')
+                r'|docs/figures/[a-z_]+\.png|Matthew_Pearson_Dissertation\.pdf)$')
 RULES = {
     'participant number': re.compile(r'(?i)\b(?:participant|rider)s?[-_ ]?(?!9(?:0[1-9]|1[0-2])\b)\d{1,3}\b'),
     'e-mail address': re.compile(r'[\w.+-]+@(?!example\.invalid)[\w-]+\.[\w.]+'),

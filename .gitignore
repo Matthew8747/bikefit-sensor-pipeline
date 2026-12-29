@@ -36,7 +36,8 @@
 *.mp4
 *.log
 
-# ---- The only exceptions: made-up data and group-level charts ----
+# ---- The only exceptions: the dissertation, made-up data and group-level charts ----
+!/Matthew_Pearson_Dissertation.pdf
 !/fake_data/demo/session-1-form.xlsx
 !/fake_data/borg/borg.xlsx
 !/fake_data/cosmed/participant-9??-session-?.xlsx
